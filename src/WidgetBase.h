@@ -54,7 +54,7 @@ public:
         connect(m_chrome->menuButton, &QPushButton::clicked, this, [this]() {
             showSettingsMenu(m_chrome->menuButton->mapToGlobal(QPoint(0, m_chrome->menuButton->height())));
         });
-        m_chrome->hide(); // Pure frameless widget style: no header bar, all controls via Right-Click (ПКМ)
+        m_chrome->hide(); // Pure frameless widget style: no header bar, all controls via Right-Click
         setChromeTitle("~/" + widgetId + " $", QString());
 
         m_compactFallbackLabel = new QLabel(this);

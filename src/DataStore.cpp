@@ -69,13 +69,13 @@ DataStore& DataStore::instance() {
 
 qint64 DataStore::intervalSecondsForStage(int stage) {
     switch (stage) {
-        case 0: return 30LL * 60;            // 30 минут (после занятия)
-        case 1: return 2LL * 3600;           // 2 часа
-        case 2: return 24LL * 3600;          // 1 день (после сна — консолидация)
-        case 3: return 3LL * 24 * 3600;      // 3 дня
-        case 4: return 7LL * 24 * 3600;      // 7 дней
-        case 5: return 14LL * 24 * 3600;     // 14 дней
-        default: return 30LL * 24 * 3600;    // 30 дней (долгосрочное закрепление)
+        case 0: return 30LL * 60;            // 30 minutes (after the class)
+        case 1: return 2LL * 3600;           // 2 hours
+        case 2: return 24LL * 3600;          // 1 day (after sleep — consolidation)
+        case 3: return 3LL * 24 * 3600;      // 3 days
+        case 4: return 7LL * 24 * 3600;      // 7 days
+        case 5: return 14LL * 24 * 3600;     // 14 days
+        default: return 30LL * 24 * 3600;    // 30 days (long-term retention)
     }
 }
 
